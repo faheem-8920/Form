@@ -1,0 +1,19 @@
+h1{
+    text-align: center;
+    color: bisque;
+    background-color: brown;
+    border: 10 solid black;
+}
+h2{
+    background-color: cornsilk;
+    color: crimson;
+
+}
+body{
+    background-color: darkgrey;
+    border: 10 solid wheat;
+}
+button{
+    
+    background-color: brown;
+}
